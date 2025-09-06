@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+
+<h:head>
+    <title>Meni za Snimke</title>
+    <h:outputStylesheet library="css" name="style.css" />
+    <link rel="icon" type="image/png" href="icon.png" />
+
+    <style>
+        body {
+            height: 100vh;
+            margin: 0;
+            background-image: url("#{resource['slike/objekat.jpg']}"); 
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            max-width: 400px;
+            margin: 80px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 30px;
+            color: #333;
+        }
+        .big-button {
+            display: block;
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 14px 0;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            background-color: #007BFF;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease, opacity 0.3s ease;
+            text-align: center;
+        }
+        .big-button:hover {
+            background-color: #0056b3;
+            opacity: 0.85;
+        }
+        .fade-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 28px;
+            font-size: 16px;
+            color: white;
+            background-color: #28a745;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.4s ease, opacity 0.4s ease;
+            text-decoration: none;
+        }
+        .fade-button:hover {
+            background-color: #1e7e34;
+            opacity: 0.8;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h1>Meni - Snimci</h1>
+        <h:form>
+            <h:commandButton value="Dodaj snimak" action="dodajSnimak.xhtml" styleClass="big-button" />
+            <h:commandButton value="Obriši snimak" action="obrisiSnimak.xhtml" styleClass="big-button" />
+            <h:commandButton value="Ažuriraj snimak" action="azurirajSnimak.xhtml" styleClass="big-button" />
+            <h:commandButton value="Prikaži snimke" action="prikaziSnimke.xhtml" styleClass="big-button" />
+            <h:commandButton value="Cuvaj na masini" action="cuvajSnimkeNaMasini.xhtml" styleClass="big-button" />
+            <h:commandButton value="Salji na server" action="saljiSnimkeNaServer.xhtml" styleClass="big-button" />
+            <h:button value="Vrati se na početnu" outcome="index.xhtml" styleClass="fade-button" />
+        </h:form>
+    </div>
+</h:body>
+
+</html>

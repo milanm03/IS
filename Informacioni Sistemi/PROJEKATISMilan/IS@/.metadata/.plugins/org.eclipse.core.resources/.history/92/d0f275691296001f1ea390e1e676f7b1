@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<urn:URNspec xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fm="http:///fm.ecore" xmlns:grl="http:///grl.ecore" xmlns:ucm.map="http:///ucm/map.ecore" xmlns:urn="http:///urn.ecore" name="URNspec" author="mmico" created="October 29, 2024, 4:55:49&#x202f;PM CET" modified="October 29, 2024, 4:55:49&#x202f;PM CET" specVersion="2" urnVersion="1.27" nextGlobalID="400">
+  <ucmspec>
+    <scenarioGroups name="ScenarioGroup7" id="7">
+      <scenarios name="ScenarioDef8" id="8"/>
+    </scenarioGroups>
+  </ucmspec>
+  <grlspec>
+    <intElements name="Centralni server" id="75" linksDest="284" linksSrc="310" type="Goal" fillColor="160,255,160" filled="true" refs="76"/>
+    <intElements name="Baza Podataka" id="83" linksDest="310 311 318 320" type="Ressource" fillColor="191,96,96" filled="true" refs="84"/>
+    <intElements name="Pristup video snimcima" id="89" linksSrc="320 322" type="Goal" fillColor="160,255,160" filled="true" refs="90"/>
+    <intElements name="Mobilna aplikacija" id="117" linksDest="298 299 305 306 322" fillColor="255,160,160" filled="true" refs="118"/>
+    <intElements name="Nadlezna lica" id="121" linksDest="377" linksSrc="305" type="Ressource" fillColor="160,255,255" filled="true" refs="122"/>
+    <intElements name="Odgovorni radnici" id="123" linksDest="378" linksSrc="306" type="Ressource" fillColor="160,255,255" filled="true" refs="124"/>
+    <intElements name="Intuitivni dizajn" id="127" linksSrc="299" fillColor="255,160,160" filled="true" refs="128"/>
+    <intElements name="Konstantni kontinualni pristup" id="129" linksSrc="298" fillColor="255,160,160" filled="true" refs="130"/>
+    <intElements name="Slanje snimaka" id="133" linksDest="293" linksSrc="284" type="Task" fillColor="255,255,160" filled="true" refs="134"/>
+    <intElements name="Kompjuter sa sacuvanim snimcima" id="137" linksDest="308" linksSrc="293" type="Ressource" fillColor="160,255,255" filled="true" refs="138"/>
+    <intElements name="Cuvanje video zapisa" id="141" linksDest="295" linksSrc="308" type="Goal" fillColor="160,255,160" filled="true" refs="142"/>
+    <intElements name="Stalno dostupni podaci" id="145" linksDest="316" linksSrc="318" fillColor="255,160,160" filled="true" refs="146"/>
+    <intElements name="Pravljenje kopija" id="147" linksSrc="316" fillColor="255,160,160" filled="true" refs="148"/>
+    <intElements name="Zastita podataka" id="149" linksDest="313 314" linksSrc="311" fillColor="255,160,160" filled="true" refs="150"/>
+    <intElements name="Sifrovanje podataka" id="153" linksSrc="314" type="Task" fillColor="255,255,160" filled="true" refs="154"/>
+    <intElements name="Kontrolisano pravo pristupa" id="155" linksSrc="313" type="Task" fillColor="255,255,160" filled="true" refs="156"/>
+    <intElements name="Obavestavanje nadleznih sluzbi" id="159" linksSrc="373 377" type="Task" fillColor="255,255,160" filled="true" refs="160"/>
+    <intElements name="Obavestavanje objekta u slucaju provale" id="161" linksSrc="374 378" type="Task" fillColor="255,255,160" filled="true" refs="162"/>
+    <intElements name="Detekcija provale" id="165" linksDest="373 374" linksSrc="363 376" type="Goal" fillColor="160,255,160" filled="true" refs="166"/>
+    <intElements name="Alarm za upozorenje" id="173" linksDest="376" linksSrc="353" fillColor="255,160,160" filled="true" refs="174"/>
+    <intElements name="Stalni video nadzor objekta" id="177" linksDest="380 381 382 388" linksSrc="295" type="Goal" fillColor="160,255,160" filled="true" refs="178"/>
+    <intElements name="Optimalni nacin snimanja" id="181" linksDest="385 386" linksSrc="388" fillColor="255,160,160" filled="true" refs="182"/>
+    <intElements name="Automatski sistem snimanja" id="185" linksSrc="386" type="Ressource" fillColor="160,255,255" filled="true" refs="186"/>
+    <intElements name="Zaposlena osoba za nadzor" id="187" linksSrc="385" type="Ressource" fillColor="160,255,255" filled="true" refs="188"/>
+    <intElements name="Analogne kamere" id="191" linksSrc="381 392 395" type="Task" fillColor="255,255,160" filled="true" refs="192"/>
+    <intElements name="Mrezne kamere" id="193" linksSrc="382 393 396" type="Task" fillColor="255,255,160" filled="true" refs="194"/>
+    <intElements name="HighRes Kamere" id="195" linksSrc="380 390 394" type="Task" fillColor="255,255,160" filled="true" refs="196"/>
+    <intElements name="Kvalitet slike" id="199" linksDest="390 392 393" fillColor="255,160,160" filled="true" refs="200"/>
+    <intElements name="Usteda finansija" id="201" linksDest="394 395 396" fillColor="255,160,160" filled="true" refs="202"/>
+    <intElements name="Obezbedjenje preko senzora" id="205" linksDest="365 366 367" linksSrc="356" type="Goal" fillColor="160,255,160" filled="true" refs="206"/>
+    <intElements name="Senzori pokreta" id="209" linksSrc="366 370" type="Task" fillColor="255,255,160" filled="true" refs="210"/>
+    <intElements name="Toplotni senzori" id="211" linksSrc="367 371" type="Task" fillColor="255,255,160" filled="true" refs="212"/>
+    <intElements name="Senzori dodira" id="213" linksDest="361" linksSrc="365 369" type="Task" fillColor="255,255,160" filled="true" refs="214"/>
+    <intElements name="Pouzdanost senzora" id="219" linksDest="369 370 371" fillColor="255,160,160" filled="true" refs="220"/>
+    <intElements name="Ugradni senzori" id="223" linksDest="350" linksSrc="361" fillColor="255,160,160" filled="true" refs="224"/>
+    <intElements name="Obezbedjenje Prozora" id="227" linksDest="358 359" linksSrc="355" fillColor="255,160,160" filled="true" refs="228"/>
+    <intElements name="Ojacano staklo" id="231" linksSrc="358" type="Task" fillColor="255,255,160" filled="true" refs="232"/>
+    <intElements name="Staklo otporno na metke" id="233" linksSrc="359" type="Task" fillColor="255,255,160" filled="true" refs="234"/>
+    <intElements name="Poboljsanje bezbednosti" id="237" linksDest="351 352 353 355 356 363" type="Goal" fillColor="160,255,160" filled="true" refs="238"/>
+    <intElements name="Obezbedjenje" id="241" linksSrc="352" fillColor="255,160,160" filled="true" refs="242"/>
+    <intElements name="Obezbedjenje vrata" id="245" linksSrc="347 348 350 351" fillColor="255,160,160" filled="true" refs="246"/>
+    <intElements name="Sigurnosna brava" id="249" linksDest="345 348" fillColor="255,160,160" filled="true" refs="250"/>
+    <intElements name="Izdrzljiva vrata" id="253" linksDest="347" type="Task" fillColor="255,255,160" filled="true" refs="254"/>
+    <intElements name="Provera autenticnosti" id="257" linksDest="331 332 333" linksSrc="329 345" type="Goal" fillColor="160,255,160" filled="true" refs="258"/>
+    <intElements name="Ovlascenje za pristup" id="261" linksDest="325 329" type="Task" fillColor="255,255,160" filled="true" refs="262"/>
+    <intElements name="Identifikacija" id="265" linksSrc="325" type="Goal" fillColor="160,255,160" filled="true" refs="266"/>
+    <intElements name="Sifra" id="269" linksSrc="331 341" type="Task" fillColor="255,255,160" filled="true" refs="270"/>
+    <intElements name="Otisak prsta" id="271" linksSrc="332 342" type="Task" fillColor="255,255,160" filled="true" refs="272"/>
+    <intElements name="Kartica" id="273" linksSrc="333 343" type="Task" fillColor="255,255,160" filled="true" refs="274"/>
+    <intElements name="Finansije" id="277" linksDest="341 342 343" fillColor="255,160,160" filled="true" refs="278"/>
+    <links xsi:type="grl:Contribution" name="Contribution284" id="284" refs="//@urndef/@specDiagrams.0/@connections.0" dest="75" src="133"/>
+    <links xsi:type="grl:Contribution" name="Contribution293" id="293" refs="//@urndef/@specDiagrams.0/@connections.1" dest="133" src="137"/>
+    <links xsi:type="grl:Contribution" name="Contribution295" id="295" refs="//@urndef/@specDiagrams.0/@connections.2" dest="141" src="177" quantitativeContribution="40"/>
+    <links xsi:type="grl:Contribution" name="Contribution298" id="298" refs="//@urndef/@specDiagrams.0/@connections.3" dest="117" src="129"/>
+    <links xsi:type="grl:Contribution" name="Contribution299" id="299" refs="//@urndef/@specDiagrams.0/@connections.4" dest="117" src="127"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition305" id="305" refs="//@urndef/@specDiagrams.0/@connections.5" dest="117" src="121"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition306" id="306" refs="//@urndef/@specDiagrams.0/@connections.6" dest="117" src="123"/>
+    <links xsi:type="grl:Contribution" name="Contribution308" id="308" refs="//@urndef/@specDiagrams.0/@connections.7" dest="137" src="141"/>
+    <links xsi:type="grl:Contribution" name="Contribution310" id="310" refs="//@urndef/@specDiagrams.0/@connections.8" dest="83" src="75"/>
+    <links xsi:type="grl:Contribution" name="Contribution311" id="311" refs="//@urndef/@specDiagrams.0/@connections.9" dest="83" src="149"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition313" id="313" refs="//@urndef/@specDiagrams.0/@connections.10" dest="149" src="155"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition314" id="314" refs="//@urndef/@specDiagrams.0/@connections.11" dest="149" src="153"/>
+    <links xsi:type="grl:Contribution" name="Contribution316" id="316" refs="//@urndef/@specDiagrams.0/@connections.12" dest="145" src="147"/>
+    <links xsi:type="grl:Contribution" name="Contribution318" id="318" refs="//@urndef/@specDiagrams.0/@connections.13" dest="83" src="145"/>
+    <links xsi:type="grl:Dependency" name="Dependency320" id="320" refs="//@urndef/@specDiagrams.0/@connections.14" dest="83" src="89"/>
+    <links xsi:type="grl:Contribution" name="Contribution322" id="322" refs="//@urndef/@specDiagrams.0/@connections.15" dest="117" src="89"/>
+    <links xsi:type="grl:Contribution" name="Contribution325" id="325" refs="//@urndef/@specDiagrams.0/@connections.16" dest="261" src="265"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition329" id="329" refs="//@urndef/@specDiagrams.0/@connections.17" dest="261" src="257"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition331" id="331" refs="//@urndef/@specDiagrams.0/@connections.18" dest="257" src="269"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition332" id="332" refs="//@urndef/@specDiagrams.0/@connections.19" dest="257" src="271"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition333" id="333" refs="//@urndef/@specDiagrams.0/@connections.20" dest="257" src="273"/>
+    <links xsi:type="grl:Contribution" name="Contribution341" id="341" refs="//@urndef/@specDiagrams.0/@connections.21" dest="277" src="269"/>
+    <links xsi:type="grl:Contribution" name="Contribution342" id="342" refs="//@urndef/@specDiagrams.0/@connections.22" dest="277" src="271"/>
+    <links xsi:type="grl:Contribution" name="Contribution343" id="343" refs="//@urndef/@specDiagrams.0/@connections.23" dest="277" src="273"/>
+    <links xsi:type="grl:Contribution" name="Contribution345" id="345" refs="//@urndef/@specDiagrams.0/@connections.24" dest="249" src="257"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition347" id="347" refs="//@urndef/@specDiagrams.0/@connections.25" dest="253" src="245"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition348" id="348" refs="//@urndef/@specDiagrams.0/@connections.26" dest="249" src="245"/>
+    <links xsi:type="grl:Contribution" name="Contribution350" id="350" refs="//@urndef/@specDiagrams.0/@connections.27" dest="223" src="245"/>
+    <links xsi:type="grl:Contribution" name="Contribution351" id="351" refs="//@urndef/@specDiagrams.0/@connections.28" dest="237" src="245"/>
+    <links xsi:type="grl:Contribution" name="Contribution352" id="352" refs="//@urndef/@specDiagrams.0/@connections.29" dest="237" src="241"/>
+    <links xsi:type="grl:Contribution" name="Contribution353" id="353" refs="//@urndef/@specDiagrams.0/@connections.30" dest="237" src="173"/>
+    <links xsi:type="grl:Contribution" name="Contribution355" id="355" refs="//@urndef/@specDiagrams.0/@connections.31" dest="237" src="227"/>
+    <links xsi:type="grl:Contribution" name="Contribution356" id="356" refs="//@urndef/@specDiagrams.0/@connections.32" dest="237" src="205"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition358" id="358" refs="//@urndef/@specDiagrams.0/@connections.33" dest="227" src="231"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition359" id="359" refs="//@urndef/@specDiagrams.0/@connections.34" dest="227" src="233"/>
+    <links xsi:type="grl:Contribution" name="Contribution361" id="361" refs="//@urndef/@specDiagrams.0/@connections.35" dest="213" src="223"/>
+    <links xsi:type="grl:Contribution" name="Contribution363" id="363" refs="//@urndef/@specDiagrams.0/@connections.36" dest="237" src="165"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition365" id="365" refs="//@urndef/@specDiagrams.0/@connections.37" dest="205" src="213"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition366" id="366" refs="//@urndef/@specDiagrams.0/@connections.38" dest="205" src="209"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition367" id="367" refs="//@urndef/@specDiagrams.0/@connections.39" dest="205" src="211"/>
+    <links xsi:type="grl:Contribution" name="Contribution369" id="369" refs="//@urndef/@specDiagrams.0/@connections.40" dest="219" src="213"/>
+    <links xsi:type="grl:Contribution" name="Contribution370" id="370" refs="//@urndef/@specDiagrams.0/@connections.41" dest="219" src="209"/>
+    <links xsi:type="grl:Contribution" name="Contribution371" id="371" refs="//@urndef/@specDiagrams.0/@connections.42" dest="219" src="211"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition373" id="373" refs="//@urndef/@specDiagrams.0/@connections.43" dest="165" src="159"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition374" id="374" refs="//@urndef/@specDiagrams.0/@connections.44" dest="165" src="161"/>
+    <links xsi:type="grl:Contribution" name="Contribution376" id="376" refs="//@urndef/@specDiagrams.0/@connections.45" dest="173" src="165"/>
+    <links xsi:type="grl:Contribution" name="Contribution377" id="377" refs="//@urndef/@specDiagrams.0/@connections.46" dest="121" src="159"/>
+    <links xsi:type="grl:Contribution" name="Contribution378" id="378" refs="//@urndef/@specDiagrams.0/@connections.47" dest="123" src="161"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition380" id="380" refs="//@urndef/@specDiagrams.0/@connections.48" dest="177" src="195"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition381" id="381" refs="//@urndef/@specDiagrams.0/@connections.49" dest="177" src="191"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition382" id="382" refs="//@urndef/@specDiagrams.0/@connections.50" dest="177" src="193"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition385" id="385" refs="//@urndef/@specDiagrams.0/@connections.51" dest="181" src="187"/>
+    <links xsi:type="grl:Decomposition" name="Decomposition386" id="386" refs="//@urndef/@specDiagrams.0/@connections.52" dest="181" src="185"/>
+    <links xsi:type="grl:Contribution" name="Contribution388" id="388" refs="//@urndef/@specDiagrams.0/@connections.53" dest="177" src="181"/>
+    <links xsi:type="grl:Contribution" name="Contribution390" id="390" refs="//@urndef/@specDiagrams.0/@connections.54" dest="199" src="195"/>
+    <links xsi:type="grl:Contribution" name="Contribution392" id="392" refs="//@urndef/@specDiagrams.0/@connections.55" dest="199" src="191"/>
+    <links xsi:type="grl:Contribution" name="Contribution393" id="393" refs="//@urndef/@specDiagrams.0/@connections.56" dest="199" src="193"/>
+    <links xsi:type="grl:Contribution" name="Contribution394" id="394" refs="//@urndef/@specDiagrams.0/@connections.57" dest="201" src="195"/>
+    <links xsi:type="grl:Contribution" name="Contribution395" id="395" refs="//@urndef/@specDiagrams.0/@connections.58" dest="201" src="191"/>
+    <links xsi:type="grl:Contribution" name="Contribution396" id="396" refs="//@urndef/@specDiagrams.0/@connections.59" dest="201" src="193"/>
+    <groups name="StrategiesGroup5" id="5" strategies="6"/>
+    <strategies name="EvaluationStrategy6" id="6" author="mmico" group="5"/>
+    <impactModel/>
+    <indicatorGroup name="Time" id="9" isRedesignCategory="true"/>
+    <indicatorGroup name="Cost" id="10" isRedesignCategory="true"/>
+    <indicatorGroup name="Quality" id="11" isRedesignCategory="true"/>
+    <indicatorGroup name="Flexibility" id="12" isRedesignCategory="true"/>
+    <featureModel/>
+  </grlspec>
+  <urndef>
+    <specDiagrams xsi:type="grl:GRLGraph" name="GRLGraph2" id="2">
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef76" id="76" x="676" y="678" succ="//@urndef/@specDiagrams.0/@connections.8" pred="//@urndef/@specDiagrams.0/@connections.0" def="75">
+        <metadata name="_height" value="61"/>
+        <metadata name="_width" value="159"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef84" id="84" x="450" y="683" succ="//@urndef/@specDiagrams.0/@connections.14" pred="//@urndef/@specDiagrams.0/@connections.8 //@urndef/@specDiagrams.0/@connections.9 //@urndef/@specDiagrams.0/@connections.13" def="83">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef90" id="90" x="446" y="577" succ="//@urndef/@specDiagrams.0/@connections.15" pred="//@urndef/@specDiagrams.0/@connections.14" def="89">
+        <metadata name="_height" value="55"/>
+        <metadata name="_width" value="135"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef118" id="118" x="689" y="569" pred="//@urndef/@specDiagrams.0/@connections.3 //@urndef/@specDiagrams.0/@connections.4 //@urndef/@specDiagrams.0/@connections.5 //@urndef/@specDiagrams.0/@connections.6 //@urndef/@specDiagrams.0/@connections.15" def="117">
+        <metadata name="_height" value="63"/>
+        <metadata name="_width" value="143"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef122" id="122" x="620" y="497" succ="//@urndef/@specDiagrams.0/@connections.5" pred="//@urndef/@specDiagrams.0/@connections.46" def="121">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef124" id="124" x="761" y="499" succ="//@urndef/@specDiagrams.0/@connections.6" pred="//@urndef/@specDiagrams.0/@connections.47" def="123">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef128" id="128" x="890" y="531" succ="//@urndef/@specDiagrams.0/@connections.4" def="127">
+        <metadata name="_height" value="57"/>
+        <metadata name="_width" value="127"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef130" id="130" x="888" y="614" succ="//@urndef/@specDiagrams.0/@connections.3" def="129">
+        <metadata name="_height" value="61"/>
+        <metadata name="_width" value="143"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef134" id="134" x="648" y="821" succ="//@urndef/@specDiagrams.0/@connections.0" pred="//@urndef/@specDiagrams.0/@connections.1" def="133">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef138" id="138" x="816" y="811" succ="//@urndef/@specDiagrams.0/@connections.1" pred="//@urndef/@specDiagrams.0/@connections.7" def="137">
+        <metadata name="_height" value="62"/>
+        <metadata name="_width" value="181"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef142" id="142" x="1020" y="752" succ="//@urndef/@specDiagrams.0/@connections.7" pred="//@urndef/@specDiagrams.0/@connections.2" def="141">
+        <metadata name="_height" value="61"/>
+        <metadata name="_width" value="130"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef146" id="146" x="271" y="688" succ="//@urndef/@specDiagrams.0/@connections.13" pred="//@urndef/@specDiagrams.0/@connections.12" def="145">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="125"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef148" id="148" x="283" y="768" succ="//@urndef/@specDiagrams.0/@connections.12" def="147">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef150" id="150" x="443" y="756" succ="//@urndef/@specDiagrams.0/@connections.9" pred="//@urndef/@specDiagrams.0/@connections.10 //@urndef/@specDiagrams.0/@connections.11" def="149">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef154" id="154" x="514" y="824" succ="//@urndef/@specDiagrams.0/@connections.11" def="153">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef156" id="156" x="367" y="826" succ="//@urndef/@specDiagrams.0/@connections.10" def="155">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef160" id="160" x="606" y="408" succ="//@urndef/@specDiagrams.0/@connections.43 //@urndef/@specDiagrams.0/@connections.46" def="159">
+        <metadata name="_height" value="57"/>
+        <metadata name="_width" value="124"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef162" id="162" x="745" y="404" succ="//@urndef/@specDiagrams.0/@connections.44 //@urndef/@specDiagrams.0/@connections.47" def="161">
+        <metadata name="_height" value="56"/>
+        <metadata name="_width" value="131"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef166" id="166" x="676" y="293" succ="//@urndef/@specDiagrams.0/@connections.36 //@urndef/@specDiagrams.0/@connections.45" pred="//@urndef/@specDiagrams.0/@connections.43 //@urndef/@specDiagrams.0/@connections.44" def="165">
+        <metadata name="_height" value="52"/>
+        <metadata name="_width" value="117"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef174" id="174" x="361" y="449" succ="//@urndef/@specDiagrams.0/@connections.30" pred="//@urndef/@specDiagrams.0/@connections.45" def="173">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef178" id="178" x="1001" y="412" succ="//@urndef/@specDiagrams.0/@connections.2" pred="//@urndef/@specDiagrams.0/@connections.48 //@urndef/@specDiagrams.0/@connections.49 //@urndef/@specDiagrams.0/@connections.50 //@urndef/@specDiagrams.0/@connections.53" def="177">
+        <metadata name="_height" value="48"/>
+        <metadata name="_width" value="124"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef182" id="182" x="1001" y="291" succ="//@urndef/@specDiagrams.0/@connections.53" pred="//@urndef/@specDiagrams.0/@connections.51 //@urndef/@specDiagrams.0/@connections.52" def="181">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef186" id="186" x="1084" y="226" succ="//@urndef/@specDiagrams.0/@connections.52" def="185">
+        <metadata name="_height" value="47"/>
+        <metadata name="_width" value="120"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef188" id="188" x="891" y="218" succ="//@urndef/@specDiagrams.0/@connections.51" def="187">
+        <metadata name="_height" value="52"/>
+        <metadata name="_width" value="127"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef192" id="192" x="1202" y="361" succ="//@urndef/@specDiagrams.0/@connections.49 //@urndef/@specDiagrams.0/@connections.55 //@urndef/@specDiagrams.0/@connections.58" def="191">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef194" id="194" x="1201" y="411" succ="//@urndef/@specDiagrams.0/@connections.50 //@urndef/@specDiagrams.0/@connections.56 //@urndef/@specDiagrams.0/@connections.59" def="193">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef196" id="196" x="1201" y="311" succ="//@urndef/@specDiagrams.0/@connections.48 //@urndef/@specDiagrams.0/@connections.54 //@urndef/@specDiagrams.0/@connections.57" def="195">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef200" id="200" x="1413" y="280" pred="//@urndef/@specDiagrams.0/@connections.54 //@urndef/@specDiagrams.0/@connections.55 //@urndef/@specDiagrams.0/@connections.56" def="199">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef202" id="202" x="1419" y="485" pred="//@urndef/@specDiagrams.0/@connections.57 //@urndef/@specDiagrams.0/@connections.58 //@urndef/@specDiagrams.0/@connections.59" def="201">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef206" id="206" x="673" y="209" succ="//@urndef/@specDiagrams.0/@connections.32" pred="//@urndef/@specDiagrams.0/@connections.37 //@urndef/@specDiagrams.0/@connections.38 //@urndef/@specDiagrams.0/@connections.39" def="205">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef210" id="210" x="668" y="127" succ="//@urndef/@specDiagrams.0/@connections.38 //@urndef/@specDiagrams.0/@connections.41" def="209">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef212" id="212" x="826" y="147" succ="//@urndef/@specDiagrams.0/@connections.39 //@urndef/@specDiagrams.0/@connections.42" def="211">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef214" id="214" x="519" y="149" succ="//@urndef/@specDiagrams.0/@connections.37 //@urndef/@specDiagrams.0/@connections.40" pred="//@urndef/@specDiagrams.0/@connections.35" def="213">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef220" id="220" x="680" y="32" pred="//@urndef/@specDiagrams.0/@connections.40 //@urndef/@specDiagrams.0/@connections.41 //@urndef/@specDiagrams.0/@connections.42" def="219">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef224" id="224" x="108" y="149" succ="//@urndef/@specDiagrams.0/@connections.35" pred="//@urndef/@specDiagrams.0/@connections.27" def="223">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef228" id="228" x="291" y="239" succ="//@urndef/@specDiagrams.0/@connections.31" pred="//@urndef/@specDiagrams.0/@connections.33 //@urndef/@specDiagrams.0/@connections.34" def="227">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef232" id="232" x="164" y="244" succ="//@urndef/@specDiagrams.0/@connections.33" def="231">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef234" id="234" x="433" y="231" succ="//@urndef/@specDiagrams.0/@connections.34" def="233">
+        <metadata name="_height" value="55"/>
+        <metadata name="_width" value="117"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef238" id="238" x="265" y="363" pred="//@urndef/@specDiagrams.0/@connections.28 //@urndef/@specDiagrams.0/@connections.29 //@urndef/@specDiagrams.0/@connections.30 //@urndef/@specDiagrams.0/@connections.31 //@urndef/@specDiagrams.0/@connections.32 //@urndef/@specDiagrams.0/@connections.36" def="237">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef242" id="242" x="230" y="443" succ="//@urndef/@specDiagrams.0/@connections.29" def="241">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef246" id="246" x="71" y="359" succ="//@urndef/@specDiagrams.0/@connections.25 //@urndef/@specDiagrams.0/@connections.26 //@urndef/@specDiagrams.0/@connections.27 //@urndef/@specDiagrams.0/@connections.28" def="245">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef250" id="250" x="106" y="436" pred="//@urndef/@specDiagrams.0/@connections.24 //@urndef/@specDiagrams.0/@connections.26" def="249">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef254" id="254" x="-9" y="436" pred="//@urndef/@specDiagrams.0/@connections.25" def="253">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef258" id="258" x="260" y="562" succ="//@urndef/@specDiagrams.0/@connections.17 //@urndef/@specDiagrams.0/@connections.24" pred="//@urndef/@specDiagrams.0/@connections.18 //@urndef/@specDiagrams.0/@connections.19 //@urndef/@specDiagrams.0/@connections.20" def="257">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef262" id="262" x="116" y="678" pred="//@urndef/@specDiagrams.0/@connections.16 //@urndef/@specDiagrams.0/@connections.17" def="261">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef266" id="266" x="110" y="760" succ="//@urndef/@specDiagrams.0/@connections.16" def="265">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef270" id="270" x="122" y="504" succ="//@urndef/@specDiagrams.0/@connections.18 //@urndef/@specDiagrams.0/@connections.21" def="269">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef272" id="272" x="122" y="556" succ="//@urndef/@specDiagrams.0/@connections.19 //@urndef/@specDiagrams.0/@connections.22" def="271">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef274" id="274" x="121" y="609" succ="//@urndef/@specDiagrams.0/@connections.20 //@urndef/@specDiagrams.0/@connections.23" def="273">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <nodes xsi:type="grl:IntentionalElementRef" name="IntentionalElementRef278" id="278" x="-19" y="561" pred="//@urndef/@specDiagrams.0/@connections.21 //@urndef/@specDiagrams.0/@connections.22 //@urndef/@specDiagrams.0/@connections.23" def="277">
+        <metadata name="_height" value="45"/>
+        <metadata name="_width" value="110"/>
+      </nodes>
+      <connections xsi:type="grl:LinkRef" source="134" target="76" link="284">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="138" target="134" link="293">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="178" target="142" link="295">
+        <label deltaX="27" deltaY="-17"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="130" target="118" link="298">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="128" target="118" link="299">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="122" target="118" link="305"/>
+      <connections xsi:type="grl:LinkRef" source="124" target="118" link="306"/>
+      <connections xsi:type="grl:LinkRef" source="142" target="138" link="308">
+        <label deltaX="-29" deltaY="1"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="76" target="84" link="310">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="150" target="84" link="311">
+        <label deltaX="-35" deltaY="-12"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="156" target="150" link="313"/>
+      <connections xsi:type="grl:LinkRef" source="154" target="150" link="314"/>
+      <connections xsi:type="grl:LinkRef" source="148" target="146" link="316">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="146" target="84" link="318">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="84" target="90" link="320"/>
+      <connections xsi:type="grl:LinkRef" source="90" target="118" link="322">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="266" target="262" link="325">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="258" target="262" link="329"/>
+      <connections xsi:type="grl:LinkRef" source="270" target="258" link="331"/>
+      <connections xsi:type="grl:LinkRef" source="272" target="258" link="332"/>
+      <connections xsi:type="grl:LinkRef" source="274" target="258" link="333"/>
+      <connections xsi:type="grl:LinkRef" source="270" target="278" link="341">
+        <label deltaX="-36" deltaY="-22"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="272" target="278" link="342">
+        <label deltaX="-10" deltaY="-14"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="274" target="278" link="343">
+        <label deltaX="27" deltaY="-18"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="258" target="250" link="345">
+        <label deltaX="-20" deltaY="-81"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="246" target="254" link="347"/>
+      <connections xsi:type="grl:LinkRef" source="246" target="250" link="348"/>
+      <connections xsi:type="grl:LinkRef" source="246" target="224" link="350">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="246" target="238" link="351">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="242" target="238" link="352">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="174" target="238" link="353">
+        <label deltaX="19" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="228" target="238" link="355">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="206" target="238" link="356">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="232" target="228" link="358"/>
+      <connections xsi:type="grl:LinkRef" source="234" target="228" link="359"/>
+      <connections xsi:type="grl:LinkRef" source="224" target="214" link="361">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="166" target="238" link="363">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="214" target="206" link="365"/>
+      <connections xsi:type="grl:LinkRef" source="210" target="206" link="366"/>
+      <connections xsi:type="grl:LinkRef" source="212" target="206" link="367"/>
+      <connections xsi:type="grl:LinkRef" source="214" target="220" link="369">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="210" target="220" link="370">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="212" target="220" link="371">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="160" target="166" link="373"/>
+      <connections xsi:type="grl:LinkRef" source="162" target="166" link="374"/>
+      <connections xsi:type="grl:LinkRef" source="166" target="174" link="376">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="160" target="122" link="377">
+        <label deltaX="-43" deltaY="-16"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="162" target="124" link="378">
+        <label deltaX="55" deltaY="-12"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="196" target="178" link="380"/>
+      <connections xsi:type="grl:LinkRef" source="192" target="178" link="381"/>
+      <connections xsi:type="grl:LinkRef" source="194" target="178" link="382"/>
+      <connections xsi:type="grl:LinkRef" source="188" target="182" link="385"/>
+      <connections xsi:type="grl:LinkRef" source="186" target="182" link="386"/>
+      <connections xsi:type="grl:LinkRef" source="182" target="178" link="388">
+        <label deltaX="32" deltaY="-28"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="196" target="200" link="390">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="192" target="200" link="392">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="194" target="200" link="393">
+        <label deltaX="30" deltaY="-30"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="196" target="202" link="394">
+        <label deltaX="27" deltaY="-81"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="192" target="202" link="395">
+        <label deltaX="-64" deltaY="-117"/>
+      </connections>
+      <connections xsi:type="grl:LinkRef" source="194" target="202" link="396">
+        <label deltaX="14" deltaY="-100"/>
+      </connections>
+    </specDiagrams>
+    <specDiagrams xsi:type="ucm.map:UCMmap" name="UCMmap3" id="3"/>
+    <specDiagrams xsi:type="fm:FeatureDiagram" name="FeatureDiagram4" id="4"/>
+  </urndef>
+  <metadata name="_Use0to100EvaluationRange" value="false"/>
+</urn:URNspec>

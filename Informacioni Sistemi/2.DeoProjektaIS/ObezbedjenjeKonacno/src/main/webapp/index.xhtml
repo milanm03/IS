@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+
+<h:head>
+    <title>Informacioni sistem objekata</title>
+    <h:outputStylesheet library="css" name="style.css" />
+    <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    body {
+        height: 100vh;
+        margin: 0;
+        background-image: url("#{resource['slike/obezbedjenjeBack.jpg']}");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    body::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 51, 102, 0.5); /* Tamnoplavi overlay */
+        z-index: 0;
+    }
+
+    .container {
+        position: relative;
+        z-index: 1;
+        max-width: 900px;
+        width: 90%;
+        background: rgba(0, 0, 255, 0.95); /* Svetloplava pozadina */
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0, 0, 102, 0.3);
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 10px;
+        color: #003366;
+        font-weight: bold;
+        font-size: 32px;
+    }
+
+    h3 {
+        margin-bottom: 35px;
+        color: #004080;
+        font-weight: normal;
+        font-size: 20px;
+    }
+
+    .button-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 20px;
+    }
+
+.big-button {
+    padding: 18px 0;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #2196F3, #1E88E5); /* Plava gradijencija */
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 12px rgba(33, 150, 243, 0.4);
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+}
+
+.big-button:hover {
+    background: linear-gradient(145deg, #1E88E5, #1565C0); /* Tamnija plava na hover */
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(21, 101, 192, 0.6);
+}
+
+    @media (max-width: 500px) {
+        h1 {
+            font-size: 24px;
+        }
+
+        h3 {
+            font-size: 16px;
+        }
+
+        .big-button {
+            font-size: 16px;
+            padding: 14px 0;
+        }
+    }
+</style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h1>Informacioni sistem za obezbeđenje objekata</h1>
+        <h3>Izaberite entitet za upravljanje:</h3>
+        <h:form>
+            <div class="button-container">
+                <h:commandButton value="Korisnik" action="korisnikindex.xhtml" styleClass="big-button" />
+                <h:commandButton value="Objekat" action="objekatindex.xhtml" styleClass="big-button" />
+                <h:commandButton value="Zaposleni" action="zaposleniindex.xhtml" styleClass="big-button" />
+                <h:commandButton value="Mašina" action="masinaindex.xhtml" styleClass="big-button" />
+                <h:commandButton value="Provala" action="provalaindex.xhtml" styleClass="big-button" />
+                <h:commandButton value="Snimak" action="snimakindex.xhtml" styleClass="big-button" />
+                <h:commandButton value="Server" action="serverindex.xhtml" styleClass="big-button" />
+            </div>
+        </h:form>
+    </div>
+</h:body>
+
+</html>

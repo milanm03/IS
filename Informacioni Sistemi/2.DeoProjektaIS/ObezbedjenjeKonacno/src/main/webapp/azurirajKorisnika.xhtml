@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+<h:head>
+    <title>Ažuriraj Korisnika</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .container {
+            width: 500px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        h3 {
+            margin-top: 0;
+            text-align: center;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            color: #555;
+        }
+        input[type="text"], input[type="number"], select {
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+        .btn {
+            background-color: #5cb85c;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #4cae4c;
+        }
+        .btn-back {
+            background-color: #6c757d;
+        }
+        .btn-back:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h3>Ažuriraj Korisnika</h3>
+        <h:form>
+            <div class="form-group">
+                <label for="id">ID Korisnika:</label>
+                <h:inputText id="id" value="#{korisnikController.uid}" required="true" type="number" requiredMessage="Unesite ID!"/>
+            </div>
+            <div class="form-group">
+                <label for="ime">Novo Ime:</label>
+                <h:inputText id="ime" value="#{korisnikController.novoIme}"/>
+            </div>
+            <div class="form-group">
+                <label for="prezime">Novo Prezime:</label>
+                <h:inputText id="prezime" value="#{korisnikController.novoPrezime}"/>
+            </div>
+            <div class="form-group">
+                <label for="email">Novi Email:</label>
+                <h:inputText id="email" value="#{korisnikController.noviEmail}"/>
+            </div>
+            <div class="form-group">
+                <label for="telefon">Novi Telefon:</label>
+                <h:inputText id="telefon" value="#{korisnikController.noviTelefon}"/>
+            </div>
+            <h:commandButton value="Ažuriraj"
+                             action="#{korisnikController.updateKorisnik(korisnikController.uid, korisnikController.novoIme, korisnikController.novoPrezime,korisnikController.noviTelefon,korisnikController.noviEmail)}"
+                              styleClass="btn"/>
+        </h:form>
+
+        <!-- Dugme za povratak -->
+        <h:form>
+            <h:commandButton value="Nazad"
+                             action="korisnikindex.xhtml?faces-redirect=true"
+                             styleClass="btn btn-back"/>
+        </h:form>
+    </div>
+</h:body>
+</html>

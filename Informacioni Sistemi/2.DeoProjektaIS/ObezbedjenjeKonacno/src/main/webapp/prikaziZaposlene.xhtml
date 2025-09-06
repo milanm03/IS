@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+<h:head>
+    <title>Prikaz Zaposlenih</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .container {
+            width: 800px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .btn {
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+            padding: 10px 0;
+            color: white;
+            display: block;
+            margin-top: 10px;
+        }
+        .btn-refresh {
+            background-color: #0275d8;
+        }
+        .btn-refresh:hover {
+            background-color: #025aa5;
+        }
+        .btn-back {
+            background-color: #28a745;
+        }
+        .btn-back:hover {
+            background-color: #218838;
+        }
+        .btn-danger {
+            background-color: #d9534f;
+            padding: 5px 10px;
+            font-size: 14px;
+        }
+        .btn-danger:hover {
+            background-color: #c9302c;
+        }
+    </style>
+</h:head>
+<h:body>
+    <div class="container">
+        <h1>Lista zaposlenih</h1>
+
+        <h:dataTable value="#{zaposleniController.sveZaposleni}" var="z"
+                     styleClass="table">
+            <h:column>
+                <f:facet name="header">ID</f:facet>
+                #{z.zaposleniId}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Ime</f:facet>
+                #{z.ime}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Prezime</f:facet>
+                #{z.prezime}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Status</f:facet>
+                #{z.status}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Lokacija</f:facet>
+                #{z.lokacija}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Objekat</f:facet>
+                #{z.objekat.naziv}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Akcije</f:facet>
+                <h:form>
+                    <h:commandButton value="Obriši"
+                                     styleClass="btn btn-danger"
+                                     action="#{zaposleniController.deleteZaposleni(z.zaposleniId)}"
+                                     onclick="if (!confirm('Da li ste sigurni?')) return false;" />
+                </h:form>
+            </h:column>
+        </h:dataTable>
+
+        <h:form style="margin-top: 20px;">
+            <h:commandButton value="Osveži"
+                             styleClass="btn btn-refresh"
+                             action="#{zaposleniController.getSveZaposleni()}" />
+            <h:commandButton value="Nazad"
+                             action="zaposleniindex.xhtml?faces-redirect=true"
+                             styleClass="btn btn-back" />
+        </h:form>
+    </div>
+</h:body>
+</html>

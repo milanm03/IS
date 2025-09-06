@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+<h:head>
+    <title>Pregled Mašina i Snimaka</title>
+    <style>
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #333;
+            text-align: left;
+        }
+        th {
+            background-color: #444;
+            color: #fff;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        tr:hover {
+            background-color: #ddd;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+        .btn {
+            padding: 6px 12px;
+            margin: 5px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</h:head>
+<h:body>
+    <div class="container">
+        <h2>Lista Mašina</h2>
+
+        <h:form>
+            <h:dataTable value="#{masinaController.masine}" var="m" border="1" style="width:100%">
+                <h:column>
+                    <f:facet name="header">ID</f:facet>
+                    #{m.idMasina}
+                </h:column>
+                <h:column>
+                    <f:facet name="header">Lokacija</f:facet>
+                    #{m.lokacija}
+                </h:column>
+                <h:column>
+                    <f:facet name="header">Server</f:facet>
+                    #{m.server != null ? m.server.naziv : 'N/A'}
+                </h:column>
+                <h:column>
+                    <f:facet name="header">Izaberi</f:facet>
+                  <h:commandLink value="Pregledaj Snimke" action="#{masinaController.prikaziSnimke(m.idMasina)}" />
+
+                </h:column>
+            </h:dataTable>
+        </h:form>
+
+        <h:panelGroup rendered="#{not empty masinaController.selectedMasinaId}">
+            <h2>Snimci na mašini ID: #{masinaController.selectedMasinaId}</h2>
+
+            <h:dataTable value="#{masinaController.snimciNaMasini}" var="s" border="1" style="width:100%">
+                <h:column>
+                    <f:facet name="header">ID Snimka</f:facet>
+                    #{s.idSnimak}
+                </h:column>
+                <h:column>
+                    <f:facet name="header">Datum</f:facet>
+                    <h:outputText value="#{s.datumSnimanja}">
+                        <f:convertDateTime pattern="dd.MM.yyyy HH:mm" />
+                    </h:outputText>
+                </h:column>
+            </h:dataTable>
+        </h:panelGroup>
+         <h:form>
+            <h:commandButton value="Nazad" action="masinaindex.xhtml?faces-redirect=true"
+                             styleClass="btn btn-back" />
+        </h:form>
+    </div>
+</h:body>
+</html>

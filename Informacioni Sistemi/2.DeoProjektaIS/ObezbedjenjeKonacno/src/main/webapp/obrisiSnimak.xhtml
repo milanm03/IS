@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+<h:head>
+    <title>Obriši Snimak</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .container {
+            width: 500px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        h3 {
+            margin-top: 0;
+            text-align: center;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            color: #555;
+        }
+        select {
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+        .btn {
+            background-color: #d9534f;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #c9302c;
+        }
+        .btn-back {
+            background-color: #6c757d;
+            margin-top: 10px;
+            width: 100%;
+            font-size: 16px;
+            padding: 10px 20px;
+            border-radius: 4px;
+            border: none;
+            color: #fff;
+            cursor: pointer;
+        }
+        .btn-back:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h3>Obriši Snimak</h3>
+        <h:form>
+            <div class="form-group">
+                <label for="snimakSelect">Odaberite Snimak (po ID-u ili putanji):</label>
+                <h:selectOneMenu id="snimakSelect" value="#{snimakKontroller.bid}" required="true" requiredMessage="Odaberite snimak!">
+                    <f:selectItem itemLabel="Izaberite" itemValue="" />
+                    <f:selectItems value="#{snimakKontroller.snimci}" var="s"
+                                   itemValue="#{s.idSnimak}" itemLabel="ID: #{s.idSnimak} - Putanja: #{s.putanja}" />
+                </h:selectOneMenu>
+                <h:message for="snimakSelect" style="color:red" />
+            </div>
+            <h:commandButton value="Obriši" action="#{snimakKontroller.deleteSnimak(snimakKontroller.bid)}" styleClass="btn" />
+        </h:form>
+
+        <h:form>
+            <h:commandButton value="Nazad" action="snimakindex.xhtml?faces-redirect=true" styleClass="btn-back" />
+        </h:form>
+    </div>
+</h:body>
+</html>

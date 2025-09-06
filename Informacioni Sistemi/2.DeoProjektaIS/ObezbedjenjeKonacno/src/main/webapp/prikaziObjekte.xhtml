@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+<h:head>
+    <title>Prikaži Objekte</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .container {
+            width: 800px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        h3 {
+            margin-top: 0;
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .btn {
+            background-color: #0275d8;
+            color: #fff;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background-color: #025aa5;
+        }
+        .btn-danger {
+            background-color: #d9534f;
+        }
+        .btn-danger:hover {
+            background-color: #c9302c;
+        }
+        .btn-back {
+            background-color: #6c757d;
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px 0;
+            font-size: 16px;
+        }
+        .btn-back:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h3>Lista Objekata</h3>
+        <h:dataTable value="#{objekatController.objekti}" var="objekat" border="1">
+            <h:column>
+                <f:facet name="header">ID</f:facet>
+                #{objekat.idObjekat}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Naziv</f:facet>
+                #{objekat.naziv}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Adresa</f:facet>
+                #{objekat.adresa}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Telefon</f:facet>
+                #{objekat.brojTelefona}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Status</f:facet>
+                #{objekat.status}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Akcije</f:facet>
+                <h:form style="display:inline;">
+                    <h:commandButton value="Obriši"
+                                     action="#{objekatController.deleteObjekat(objekat.idObjekat)}"
+                                     styleClass="btn btn-danger" />
+                </h:form>
+                <h:form style="display:inline; margin-left:5px;">
+                    <h:commandButton value="Ažuriraj"
+                                     action="azurirajObjekat.xhtml?faces-redirect=true">
+                        <f:setPropertyActionListener target="#{objekatController.uid}" value="#{objekat.idObjekat}" />
+                        <f:setPropertyActionListener target="#{objekatController.noviNaziv}" value="#{objekat.naziv}" />
+                        <f:setPropertyActionListener target="#{objekatController.novaAdresa}" value="#{objekat.adresa}" />
+                        <f:setPropertyActionListener target="#{objekatController.noviBrojTelefona}" value="#{objekat.brojTelefona}" />
+                        <f:setPropertyActionListener target="#{objekatController.noviStatus}" value="#{objekat.status}" />
+                    </h:commandButton>
+                </h:form>
+            </h:column>
+        </h:dataTable>
+
+        <!-- Dugme za povratak -->
+        <h:form>
+            <h:commandButton value="Nazad"
+                             action="objekatindex.xhtml?faces-redirect=true"
+                             styleClass="btn btn-back" />
+        </h:form>
+    </div>
+</h:body>
+</html>

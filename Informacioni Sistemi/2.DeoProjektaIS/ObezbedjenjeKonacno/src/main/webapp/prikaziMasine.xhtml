@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+<h:head>
+    <title>Prikaži Mašine</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f5f5f5; }
+        .container { width: 800px; margin: 50px auto; background: #fff; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); padding: 20px; }
+        h3 { margin-top: 0; text-align: center; color: #333; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { padding: 10px; border: 1px solid #ddd; text-align: center; }
+        th { background-color: #f2f2f2; }
+        .btn { background-color: #0275d8; color: #fff; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 14px; }
+        .btn:hover { background-color: #025aa5; }
+        .btn-danger { background-color: #d9534f; }
+        .btn-danger:hover { background-color: #c9302c; }
+        .btn-back { background-color: #6c757d; margin-top: 15px; width: 100%; padding: 10px 0; font-size: 16px; border: none; border-radius: 4px; cursor: pointer; color: white; }
+        .btn-back:hover { background-color: #5a6268; }
+        form.inline { display: inline; margin-right: 5px; }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h3>Lista Mašina</h3>
+
+        <h:dataTable value="#{masinaController.masine}" var="masina" border="1">
+            <h:column>
+                <f:facet name="header">ID</f:facet>
+                #{masina.idMasina}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Lokacija</f:facet>
+                #{masina.lokacija}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Server</f:facet>
+                #{masina.server.naziv}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Broj Snimaka</f:facet>
+                <h:outputText value="#{masina.snimci.size()} snimaka" />
+            </h:column>
+            <h:column>
+                <f:facet name="header">Akcije</f:facet>
+
+                <!-- Forma za brisanje -->
+                <h:form class="inline">
+                    <h:commandButton value="Obriši"
+                                     action="#{masinaController.obrisiMasinuSaId(masina.idMasina)}"
+                                     styleClass="btn btn-danger"
+                                     onclick="if (!confirm('Da li ste sigurni da želite da obrišete ovu mašinu?')) return false;" />
+                </h:form>
+
+                <!-- Forma za ažuriranje -->
+                <h:form class="inline">
+                    <h:commandButton value="Ažuriraj"
+                                     action="azurirajMasinu.xhtml?faces-redirect=true"
+                                     styleClass="btn">
+                        <f:setPropertyActionListener target="#{masinaController.uid}" value="#{masina.idMasina}" />
+                        <f:setPropertyActionListener target="#{masinaController.novaLokacija}" value="#{masina.lokacija}" />
+                        <f:setPropertyActionListener target="#{masinaController.noviServerId}" value="#{masina.server.idServer}" />
+                    </h:commandButton>
+                </h:form>
+            </h:column>
+        </h:dataTable>
+
+        <!-- Dugme za povratak -->
+        <h:form>
+            <h:commandButton value="Nazad"
+                             action="masinaindex.xhtml?faces-redirect=true"
+                             styleClass="btn-back" />
+        </h:form>
+    </div>
+</h:body>
+</html>

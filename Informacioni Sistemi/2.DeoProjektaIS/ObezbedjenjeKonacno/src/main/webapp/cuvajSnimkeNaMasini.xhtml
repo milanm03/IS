@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+<h:head>
+    <title>Sačuvaj Snimke na Mašini</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f5f5f5; }
+        .container { width: 900px; margin: 50px auto; background: #fff; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); padding: 20px; }
+        h3 { margin-top: 0; text-align: center; color: #333; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { padding: 10px; border: 1px solid #ddd; text-align: center; }
+        th { background-color: #f2f2f2; }
+        .btn { background-color: #0275d8; color: #fff; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 14px; }
+        .btn:hover { background-color: #025aa5; }
+        .btn-back { background-color: #6c757d; margin-top: 15px; width: 100%; padding: 10px 0; font-size: 16px; border: none; border-radius: 4px; cursor: pointer; color: white; }
+        .btn-back:hover { background-color: #5a6268; }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h3>Sačuvaj Snimke na Mašini</h3>
+
+        <h:dataTable value="#{snimakKontroller.snimci}" var="snimak" border="1">
+            <h:column>
+                <f:facet name="header">ID</f:facet>
+                #{snimak.idSnimak}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Datum</f:facet>
+                #{snimak.datumSnimanja}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Putanja</f:facet>
+                #{snimak.putanja}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Objekat</f:facet>
+                #{snimak.objekat.naziv}
+            </h:column>
+            <h:column>
+                <f:facet name="header">Akcija</f:facet>
+                <h:form>
+                    <h:commandButton value="Sačuvaj"
+                                     action="#{snimakKontroller.cuvajSnimkeNaMasini(snimak.idSnimak)}"
+                                     styleClass="btn"
+                                     onclick="if (!confirm('Da li ste sigurni da želite da sačuvate snimak na mašini?')) return false;" />
+                </h:form>
+            </h:column>
+        </h:dataTable>
+
+        <h:form>
+            <h:commandButton value="Nazad"
+                             action="snimakindex.xhtml?faces-redirect=true"
+                             styleClass="btn-back" />
+        </h:form>
+    </div>
+</h:body>
+</html>

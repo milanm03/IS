@@ -1,0 +1,161 @@
+/* Glavni naslov stranice */
+h1 {
+    margin: 1rem;
+    font-family: "Century Gothic", sans-serif;
+    font-size: 2.8rem;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Podnaslov */
+h3 {
+    margin: 0.5rem 1rem;
+    font-family: "Century Gothic", sans-serif;
+    font-size: 1.6rem;
+    color: #cce6ff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Kontejner */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Glavno dugme */
+.big-button {
+    display: block;
+    width: 320px;
+    padding: 1.2em;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #00aaff, #0066cc);
+    color: white;
+    font-size: 1.4rem;
+    font-family: "Century Gothic", sans-serif;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
+    transition: all 0.3s ease-in-out;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+.big-button:hover {
+    background: linear-gradient(135deg, #0066cc, #004a99);
+    transform: scale(1.05);
+}
+
+/* Kontejner za dugmiće */
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* Stil za tabelu (ako koristiš) */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 2rem;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-family: "Century Gothic", sans-serif;
+}
+
+.table th {
+    background-color: #007bff;
+    color: white;
+}
+
+.table td {
+    background-color: #f9f9f9;
+}
+
+/* Stil za dugmad u tabeli */
+.btn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-family: "Century Gothic", sans-serif;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Crveno dugme */
+.btn-danger {
+    background-color: #d9534f;
+}
+
+.btn-danger:hover {
+    background-color: #c9302c;
+}
+
+/* Sivo dugme (npr. za nazad) */
+.btn-back {
+    background-color: #28a745; /* zelena */
+    color: #fff;
+    border: none;
+    padding: 10px 0;
+    width: 320px;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-family: "Century Gothic", sans-serif;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-back:hover {
+    background-color: #218838;
+}
+
+/* Animacija fadeIn */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Pozadina tela sa overlay slojem */
+h\:body {
+    position: relative;
+    height: 100vh;
+    margin: 0;
+    background-image: url('slike/obezbedjenjeBack.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: "Century Gothic", sans-serif;
+}
+
+h\:body::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}

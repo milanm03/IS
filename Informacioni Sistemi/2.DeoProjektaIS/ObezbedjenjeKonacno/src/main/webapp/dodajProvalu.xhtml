@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://java.sun.com/jsf/html">
+
+<h:head>
+    <title>Dodaj Provalu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            background-color: white;
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        input[type="text"],
+        input[type="number"] {
+            width: 100%;
+            padding: 8px 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .btn {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            width: 100%;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #218838;
+        }
+        .btn-back {
+            background-color: #6c757d;
+            margin-top: 10px;
+        }
+        .btn-back:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h2>Dodaj Provalu</h2>
+
+        <h:form>
+            <div class="form-group">
+                <h:outputLabel for="vreme" value="Vreme provale:" />
+                <h:inputText id="vreme" value="#{provalaController.datumProvale}" required="true" />
+            </div>
+
+            <div class="form-group">
+                <h:outputLabel for="opis" value="Opis provale:" />
+                <h:inputText id="opis" value="#{provalaController.opis}" required="true" />
+            </div>
+
+            <div class="form-group">
+                <h:outputLabel for="objekat" value="ID Objekta:" />
+                <h:inputText id="objekat" value="#{provalaController.bid}" required="true" />
+            </div>
+
+            <h:commandButton value="Dodaj Provalu"
+                             styleClass="btn"
+                             action="#{provalaController.addProvala(provalaController.datumProvale, provalaController.opis, provalaController.bid)}" />
+        </h:form>
+
+        <h:form>
+            <h:commandButton value="Nazad"
+                             action="provalaindex.xhtml?faces-redirect=true"
+                             styleClass="btn btn-back" />
+        </h:form>
+    </div>
+</h:body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+<h:head>
+    <title>Obriši Provalu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .container {
+            width: 500px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        h3 {
+            margin-top: 0;
+            text-align: center;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            color: #555;
+        }
+        select {
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+        .btn {
+            background-color: #d9534f;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #c9302c;
+        }
+        .btn-back {
+            background-color: #6c757d;
+        }
+        .btn-back:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h3>Obriši Provalu</h3>
+        <h:form>
+            <div class="form-group">
+                <label for="provalaSelect">Odaberite Provalu:</label>
+                <h:selectOneMenu id="provalaSelect" value="#{provalaController.bid}" required="true" requiredMessage="Odaberite provalu!">
+                    <f:selectItems value="#{provalaController.listProvala}" var="p"
+                                   itemValue="#{p.idProvala}" itemLabel="#{p.opis} - #{p.objekat.naziv}" />
+                </h:selectOneMenu>
+            </div>
+            <h:commandButton value="Obriši" action="#{provalaController.deleteProvala(provalaController.bid)}" styleClass="btn"/>
+        </h:form>
+
+        <!-- Dugme za povratak -->
+        <h:form>
+            <h:commandButton value="Nazad" action="provalaindex.xhtml?faces-redirect=true" styleClass="btn btn-back"/>
+        </h:form>
+    </div>
+</h:body>
+</html>

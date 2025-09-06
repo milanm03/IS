@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
+       xmlns:f="http://xmlns.jcp.org/jsf/core">
+<h:head>
+    <title>Ažuriraj Snimak</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .container {
+            width: 500px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        h3 {
+            margin-top: 0;
+            text-align: center;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            color: #555;
+        }
+        input[type="text"], input[type="number"], select {
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+        .btn {
+            background-color: #5cb85c;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #4cae4c;
+        }
+        .btn-back {
+            background-color: #6c757d;
+        }
+        .btn-back:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h3>Ažuriraj Snimak</h3>
+        <h:form>
+            <div class="form-group">
+                <label for="idSnimka">ID Snimka:</label>
+                <h:inputText id="idSnimka" value="#{snimakKontroller.bid}" type="number" required="true" requiredMessage="Unesite ID snimka!"/>
+                <h:message for="idSnimka" style="color:red"/>
+            </div>
+
+            <div class="form-group">
+                <label for="datumSnimanja">Novi Datum Snimanja:</label>
+                <h:inputText id="datumSnimanja" value="#{snimakKontroller.noviDatumSnimanja}"/>
+            </div>
+
+            <div class="form-group">
+                <label for="novaPutanja">Nova Putanja:</label>
+                <h:inputText id="novaPutanja" value="#{snimakKontroller.novaPutanja}"/>
+            </div>
+
+            <div class="form-group">
+                <label for="noviObjekatId">Novi Objekat ID:</label>
+                <h:inputText id="noviObjekatId" value="#{snimakKontroller.noviObjekatId}" type="number"/>
+            </div>
+
+            <div class="form-group">
+                <label for="novoPoslato">Novo Poslato:</label>
+                <h:selectBooleanCheckbox id="novoPoslato" value="#{snimakKontroller.novoPoslato}"/>
+            </div>
+
+            <!-- Novo: Izbor postojeće mašine po lokaciji -->
+            <div class="form-group">
+                <label for="novaMasina">Nova Mašina (po lokaciji):</label>
+                <h:selectOneMenu id="novaMasina" value="#{snimakKontroller.novaMasinaId}">
+                    <f:selectItem itemLabel="-- Izaberi Mašinu --" itemValue="" noSelectionOption="true"/>
+                    <f:selectItems value="#{snimakKontroller.listaMasina}" var="m"
+                                   itemLabel="#{m.lokacija}" itemValue="#{m.idMasina}"/>
+                </h:selectOneMenu>
+            </div>
+
+            <!-- Novo: Izbor postojećeg servera po nazivu -->
+            <div class="form-group">
+                <label for="noviServer">Novi Server (po nazivu):</label>
+                <h:selectOneMenu id="noviServer" value="#{snimakKontroller.noviServerId}">
+                    <f:selectItem itemLabel="-- Izaberi Server --" itemValue="" noSelectionOption="true"/>
+                    <f:selectItems value="#{snimakKontroller.listaServera}" var="s"
+                                   itemLabel="#{s.naziv}" itemValue="#{s.idServer}"/>
+                </h:selectOneMenu>
+            </div>
+
+            <h:commandButton value="Ažuriraj"
+                             action="#{snimakKontroller.updateSnimak(snimakKontroller.bid, snimakKontroller.noviDatumSnimanja, snimakKontroller.noviObjekatId, snimakKontroller.novoPoslato, snimakKontroller.novaPutanja, snimakKontroller.novaMasinaId, snimakKontroller.noviServerId)}"
+                             styleClass="btn"/>
+        </h:form>
+
+        <!-- Dugme za povratak -->
+        <h:form>
+            <h:commandButton value="Nazad"
+                             action="snimakindex.xhtml?faces-redirect=true"
+                             styleClass="btn btn-back"/>
+        </h:form>
+    </div>
+</h:body>
+</html>

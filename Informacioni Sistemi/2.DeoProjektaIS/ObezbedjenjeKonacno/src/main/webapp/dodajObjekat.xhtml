@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+    <title>Dodaj Objekat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 500px;
+            margin: 60px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            padding: 20px 30px;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+        .form-field {
+            margin-bottom: 15px;
+        }
+        .form-field label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+        .form-field input[type="text"],
+        .form-field input[type="number"],
+        .form-field select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .form-field input[type="checkbox"] {
+            margin-right: 5px;
+        }
+        .btn-submit {
+            width: 100%;
+            padding: 10px 0;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .btn-submit:hover {
+            background-color: #218838;
+        }
+        .btn-back {
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+            padding: 10px 0;
+            background-color: #6c757d;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            text-align: center;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+        .btn-back:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h2>Dodaj novi objekat</h2>
+        <h:form>
+            <div class="form-field">
+                <label for="naziv">Naziv:</label>
+                <h:inputText id="naziv" value="#{objekatController.naziv}" required="true"/>
+            </div>
+            <div class="form-field">
+                <label for="adresa">Adresa:</label>
+                <h:inputText id="adresa" value="#{objekatController.adresa}" required="true"/>
+            </div>
+            <div class="form-field">
+                <label for="brojTel">Broj telefona:</label>
+                <h:inputText id="brojTel" value="#{objekatController.brojTelefona}" required="true"/>
+            </div>
+            <div class="form-field">
+                <label for="status">U toku je provala?:</label>
+                <h:selectBooleanCheckbox id="status" value="#{objekatController.status}" />
+            </div>
+            <div class="form-field">
+                <label for="masinaId">ID Mašine:</label>
+                <h:inputText id="masinaId" value="#{objekatController.bid}" required="true"/>
+            </div>
+
+            <h:commandButton value="Dodaj objekat"
+                              action="#{objekatController.addObjekat(objekatController.naziv, objekatController.adresa, objekatController.brojTelefona, objekatController.status, objekatController.bid)}"
+                              styleClass="btn-submit" />
+        </h:form>
+
+        <h:form>
+            <h:commandButton value="Nazad" action="objekatindex.xhtml" styleClass="btn-back"/>
+        </h:form>
+    </div>
+</h:body>
+</html>

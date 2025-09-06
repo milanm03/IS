@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://java.sun.com/jsf/html">
+
+<h:head>
+    <title>Dodaj Korisnika</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            background-color: white;
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 8px 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .btn {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            width: 100%;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #218838;
+        }
+        .btn-back {
+            background-color: #6c757d;
+        }
+        .btn-back:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</h:head>
+
+<h:body>
+    <div class="container">
+        <h2>Dodaj Korisnika</h2>
+
+        <h:form>
+            <div class="form-group">
+                <h:outputLabel for="ime" value="Ime:" />
+                <h:inputText id="ime" value="#{korisnikController.ime}" />
+            </div>
+
+            <div class="form-group">
+                <h:outputLabel for="prezime" value="Prezime:" />
+                <h:inputText id="prezime" value="#{korisnikController.prezime}" />
+            </div>
+
+            <div class="form-group">
+                <h:outputLabel for="telefon" value="Telefon:" />
+                <h:inputText id="telefon" value="#{korisnikController.telefon}" />
+            </div>
+
+            <div class="form-group">
+                <h:outputLabel for="email" value="Email:" />
+                <h:inputText id="email" value="#{korisnikController.email}" />
+            </div>
+
+            <h:commandButton value="Dodaj Korisnika"
+                             styleClass="btn"
+                             action="#{korisnikController.addKorisnik(
+                                         korisnikController.ime,
+                                         korisnikController.prezime,
+                                         korisnikController.telefon,
+                                         korisnikController.email
+                             )}" />
+        </h:form>
+       
+
+        <!-- Dugme za povratak -->
+        <h:form>
+            <h:commandButton value="Nazad"
+                             action="korisnikindex.xhtml?faces-redirect=true"
+                             styleClass="btn btn-back" />
+        </h:form>
+    </div>
+</h:body>
+</html>
